@@ -1,0 +1,4 @@
+-- Создание базы данных для проекта "Система учёта доставки заказов"
+CREATE DATABASE IF NOT EXISTS delivery_db
+    CHARACTER SET utf8mb4
+    COLLATE utf8mb4_unicode_ci;
